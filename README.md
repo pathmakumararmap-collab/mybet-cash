@@ -242,3 +242,5 @@ App එක `runtimeVersion: fingerprint` පාවිච්චි කරන න�
 npx tsc --noEmit
 npx expo lint
 ```
+#   m y b e t - c a s h  
+ 
